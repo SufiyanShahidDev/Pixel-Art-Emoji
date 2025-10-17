@@ -1,0 +1,132 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.container{
+    display: grid;
+    grid-template-columns: repeat(24,1fr);
+    grid-auto-rows: 50px;
+    border: 2px black solid;
+    /* grid-auto-columns: 10px; */
+    
+}
+
+.items{
+    border: 2px black solid;
+    color: white
+}
+
+.items-58, .items-59, .items-60, .items-61, .items-62{
+    background-color: black;
+}
+
+.items-82, .items-83, .items-84, .items-85, .items-86{
+    background-color: yellow;
+}
+
+.items-80, .items-81, .items-87, .items-88{
+    background-color: black;
+}
+
+.items-104, .items-105, .items-106, .items-107, .items-108, .items-109, .items-110, .items-111, .items-112{
+    background-color: yellow;
+}
+
+.items-103, .items-113{
+    background-color: black;
+}
+
+.items-127, .items-128, .items-129, .items-130, .items-131, .items-132, .items-133, .items-134, .items-135, .items-136, .items-137{
+    background-color: yellow;
+}
+
+.items-126, .items-138{
+    background-color: black;
+}
+
+.items-151, .items-152, .items-153, .items-154, .items-155, .items-156, .items-157, .items-158, .items-159, .items-160, .items-161{
+    background-color: yellow;
+}
+
+.items-150, .items-162{
+    background-color: black;
+}
+
+.items-173, .items-174, .items-175, .items-176, .items-177, .items-178, .items-179, .items-180, .items-181, .items-182, .items-183, .items-184, .items-185, .items-186, .items-187{
+    background-color: black;
+}
+
+.items-197, .items-211, .items-199, .items-202, .items-203{
+    background-color: black;
+}
+
+.items-198, .items-204, .items-210{
+    background-color: yellow;
+}
+
+.items-205, .items-208, .items-209{
+    background-color: black;
+}
+
+.items-221, .items-235, .items-225, .items-226, .items-223, .items-227, .items-229, .items-232, .items-231, .items-233 {
+    background-color: black;
+}
+
+.items-222, .items-234, .items-228{
+    background-color: yellow;
+}
+
+.items-245, .items-259, .items-249, .items-248, .items-250, .items-254, .items-255, .items-256{
+    background-color: black;
+}
+
+.items-246, .items-247, .items-251, .items-252, .items-253, .items-257, .items-258{
+    background-color: yellow;
+}
+
+.items-270, .items-271, .items-272, .items-273, .items-274, .items-275, .items-276, .items-277, .items-278, .items-279, .items-280, .items-281, .items-282, .items-283{
+    background-color: yellow;
+}
+
+.items-269, .items-283{
+    background-color: black;
+}
+
+.items-294, .items-306, .items-303, .items-297{
+    background-color: black;
+}
+
+.items-295, .items-296, .items-298, .items-299, .items-300, .items-301, .items-302, .items-304, .items-305{
+    background-color: yellow;
+}
+
+.items-319, .items-320, .items-321, .items-329, .items-327, .items-328{
+    background-color: yellow;
+}
+
+.items-318, .items-322, .items-323, .items-324, .items-325, .items-326, .items-330{
+    background-color: black;
+}
+
+.items-343, .items-353{
+    background-color: black;
+}
+
+.items-344, .items-345, .items-346, .items-347, .items-348, .items-349, .items-350, .items-351, .items-352{
+    background-color: yellow;
+}
+
+.items-368, .items-369, .items-377, .items-376, .items-375{
+    background-color: black;
+}
+
+.items-370, .items-371, .items-372, .items-373, .items-374{
+    background-color: yellow;
+}
+
+.items-394, .items-395, .items-396, .items-397, .items-398{
+    background-color: black;
+}
